@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "seconds": 6,
+  "width": 720,
+  "height": 1280,
+  "cues": [
+    [0.1, 2.8, "Why does a lamp cast a shadow?"],
+    [3, 5.9, "Its shade blocks some of the light."]
+  ]
+}

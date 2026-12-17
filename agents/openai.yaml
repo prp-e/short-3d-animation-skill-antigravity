@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short 3D Animation Skill"
+  short_description: "Direct character performances and 3D shorts in Blender"
+  default_prompt: "Use $short-3d-animation-skill to stage a vertical 3D short with a five-second acting test, fitted character rigs, expressive poses and motivated lighting."

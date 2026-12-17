@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.blend*
+*.wav
+*.onnx
+*.bin
+*.mp4
+*.glb
+*.ply
+*.png
+*.jpg
+/work/
+/outputs/
+
+# Private shot notes and media locations
+/references/local-performance.md

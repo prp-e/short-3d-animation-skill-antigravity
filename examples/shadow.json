@@ -1,0 +1,11 @@
+{
+  "fps": 30,
+  "seconds": 6,
+  "width": 720,
+  "height": 1280,
+  "cues": [
+    [0.1, 1.65, "The ball stops."],
+    [1.8, 3.59, "Why does the shadow move?"],
+    [3.6, 5.95, "The light moves around it."]
+  ]
+}
